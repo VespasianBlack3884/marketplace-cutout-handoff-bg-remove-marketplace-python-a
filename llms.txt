@@ -1,0 +1,19 @@
+# marketplace-cutout-handoff-bg-remove-marketplace-python-a
+
+> A small Python service for removing listing image backgrounds and handing the cutout to an order workflow.
+
+## What this repository proves
+
+User outcome: A runnable order handoff example with typed input models and deterministic coverage.
+Use case: marketplace listing cutouts
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `image.background_remove`
+
+Infrai capabilities used: image.background_remove, storage.bucket.create, storage.object.put
+Runnable entry points: see README.md
+Verification sources: `tests/conftest.py`, `tests/test_cutout_handoff.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
